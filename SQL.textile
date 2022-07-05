@@ -1,0 +1,2 @@
+Table is an object that consists of rows and columns to store and retrieve data whenever the user needs it. 
+View is a virtual table based on an SQL statement's result set and will disappear when the current session is closed. 

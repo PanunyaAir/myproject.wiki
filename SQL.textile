@@ -1,4 +1,13 @@
+SQL and MySQL
+SQL is coding language, MY SQL is a tool
+
+Table and View
 Table is an object that consists of rows and columns to store and retrieve data whenever the user needs it. 
 View is a virtual table based on an SQL statement's result set and will disappear when the current session is closed. 
 
-Use GROUP BY when we use aggregate function. GROUP BY is to arrange identical data into groups.  
+GROUP BY is to arrange identical data into groups.
+Having works similarly to Where. Having is used to filter records from groups. Where is used to filter the records from the table 
+The simple rule: If we work with aggregate functions, use GROUP BY and HAVING. If we apply general conditions, use WHERE.
+
+
+

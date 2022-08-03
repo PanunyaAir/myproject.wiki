@@ -16,7 +16,10 @@ There are 3 types: ROW_NUMBER(), RANK(), DENSE_RANK()
 
 ROW_NUMBER() returns a unique sequential number to each row, starting at 1 even if there are duplicates.
 RANK() returns a unique sequential number to each row, starting at 1. When there're duplicates, it will be returned the same rank, and skip ranking of the duplicates. 
-DENSE_RANK() it won't skip the ranking of the duplicates which means the next row will have the next rank in the sequence. When the data is partitioned, the integer value is reset to 1 when the partition changes.
+DENSE_RANK() it won't skip the ranking of the duplicates which means the next row will have the next rank in the sequence. 
+
+### Partition
+When the data is partitioned, the integer value is reset to 1 when the partition changes.
 
 ### Join
 Inner join — Return matched rows

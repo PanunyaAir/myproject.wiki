@@ -17,9 +17,9 @@ Order by is used to sort the results in a descending or ascending order.
 The RANK() function is a window function that assigns a rank to each row in a query's result set.
 There are 3 types: ROW_NUMBER(), RANK(), DENSE_RANK() 
 
-ROW_NUMBER() returns a unique sequential number to each row, starting at 1 even if there are duplicates.
-RANK() returns a unique sequential number to each row, starting at 1. When there're duplicates, it will be returned the same rank, and skip ranking of the duplicates. 
-DENSE_RANK() it won't skip the ranking of the duplicates which means the next row will have the next rank in the sequence. 
+* ROW_NUMBER() returns a unique sequential number to each row, starting at 1 even if there are duplicates.
+* RANK() returns a unique sequential number to each row, starting at 1. When there're duplicates, it will be returned the same rank, and skip ranking of the duplicates. 
+* DENSE_RANK() it won't skip the ranking of the duplicates which means the next row will have the next rank in the sequence. 
 
 ### Partition
 Partition is used to divide the data into a smaller subset. When the data is partitioned, the integer value is reset to 1 when the partition changes.
@@ -27,5 +27,22 @@ Partition is used to divide the data into a smaller subset. When the data is par
 ### Join
 * Inner join — Return matched rows
 * Left join — return matched rows and not matched rows
+
+### Union and Join
+Union is used to combine rows from two tables, whereas Join combines columns from two or more tables
+
+### Subqueries or nested query 
+It executes inner query first then outer
+
+### Standard SQL Query — must be in this order
+> select
+> from
+> where
+> group by
+> having 
+> order by
+> limit
+
+
 
 

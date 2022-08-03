@@ -1,4 +1,4 @@
-# SQL and MySQL
+### SQL and MySQL
 SQL is coding language, MY SQL is a tool
 
 Table and View

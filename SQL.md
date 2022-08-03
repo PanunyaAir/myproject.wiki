@@ -14,8 +14,8 @@ The simple rule: If we work with aggregate functions, use GROUP BY and HAVING. I
 The RANK() function is a window function that assigns a rank to each row in a query's result set.
 There are 3 types: ROW_NUMBER(), RANK(), DENSE_RANK() 
 
-ROW_NUMBER() returns an increasing unique rank to each row, starting at 1 even if there are duplicates.
-RANK() returns an increasing rank to each row, starting at 1. When there're duplicates, it will be return the same rank, and skip ranking of the duplicates. 
+ROW_NUMBER() returns a unique sequential number to each row, starting at 1 even if there are duplicates.
+RANK() returns a unique sequential number to each row, starting at 1. When there're duplicates, it will be returned the same rank, and skip ranking of the duplicates. 
 DENSE_RANK() it won't skip the ranking of the duplicates which means the next row will have the next rank in the sequence. When the data is partitioned, the integer value is reset to 1 when the partition changes.
 
 ### Join

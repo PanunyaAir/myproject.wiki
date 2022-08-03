@@ -35,13 +35,13 @@ Union is used to combine rows from two tables, whereas Join combines columns fro
 It executes inner query first then outer
 
 ### Standard SQL Query — must be in this order
-``select``
-``from``
-``where``
-``group by``
-``having ``
-``order by``
-``limit``
+`select
+from
+where
+group by
+having 
+order by
+limit`
 
 
 

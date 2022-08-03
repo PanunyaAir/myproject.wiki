@@ -16,4 +16,6 @@ RANK() returns an increasing rank to each row, starting at 1. When there're dupl
 DENSE_RANK() it won't skip the ranking of the duplicates which means the next row will have the next rank in the sequence.
 When the data is partitioned, the integer value is reset to 1 when the partition changes.
 
+Inner join — Return matched rows
+
 

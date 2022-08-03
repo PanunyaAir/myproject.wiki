@@ -25,6 +25,7 @@ DENSE_RANK() it won't skip the ranking of the duplicates which means the next ro
 Partition is used to divide the data into a smaller subset. When the data is partitioned, the integer value is reset to 1 when the partition changes.
 
 ### Join
-Inner join — Return matched rowsLeft join — return matched rows and not matched rows
+* Inner join — Return matched rows
+* Left join — return matched rows and not matched rows
 
 

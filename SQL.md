@@ -1,17 +1,18 @@
 ### SQL and MySQL
 SQL is coding language, MY SQL is a tool
 
-Table and View
+### Table and View
 Table is an object that consists of rows and columns to store and retrieve data whenever the user needs it. 
 View is a virtual table based on an SQL statement's result set and will disappear when the current session is closed. 
 
-GROUP BY is to arrange identical data into groups.
+### Group by and Having  
+Group by is used to arrange identical data into groups.
 Having works similarly to Where. Having is used to filter records from groups. Where is used to filter the records from the table 
 The simple rule: If we work with aggregate functions, use GROUP BY and HAVING. If we apply general conditions, use WHERE.
 
+### Rank
 The RANK() function is a window function that assigns a rank to each row in a query's result set.
-There are 3 types: ROW_NUMBER(), RANK(), DENSE_RANK() 
-ROW_NUMBER() returns an increasing unique rank to each row, starting at 1 even if there are duplicates.
+There are 3 types: ROW_NUMBER(), RANK(), DENSE_RANK() ROW_NUMBER() returns an increasing unique rank to each row, starting at 1 even if there are duplicates.
 RANK() returns an increasing rank to each row, starting at 1. When there're duplicates, it will be return the same rank, and skip ranking of the duplicates. 
 DENSE_RANK() it won't skip the ranking of the duplicates which means the next row will have the next rank in the sequence.
 When the data is partitioned, the integer value is reset to 1 when the partition changes.

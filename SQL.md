@@ -43,6 +43,9 @@ It executes inner query first then outer
 * order by
 * limit
 
+### Alter 
+Alter is used to add, delete, or modify columns in an existing table
+
 
 
 

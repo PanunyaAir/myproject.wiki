@@ -10,6 +10,9 @@ Group by is used to arrange identical data into groups.
 Having works similarly to Where. Having is used to filter records from groups. Where is used to filter the records from the table 
 The simple rule: If we work with aggregate functions, use GROUP BY and HAVING. If we apply general conditions, use WHERE.
 
+### Order by 
+Order by is used to sort the results in a descending or ascending order.
+
 ### Rank
 The RANK() function is a window function that assigns a rank to each row in a query's result set.
 There are 3 types: ROW_NUMBER(), RANK(), DENSE_RANK() 
@@ -19,9 +22,10 @@ RANK() returns a unique sequential number to each row, starting at 1. When there
 DENSE_RANK() it won't skip the ranking of the duplicates which means the next row will have the next rank in the sequence. 
 
 ### Partition
-When the data is partitioned, the integer value is reset to 1 when the partition changes.
+Partition is used to divide the data into a smaller subset. When the data is partitioned, the integer value is reset to 1 when the partition changes.
 
 ### Join
 Inner join — Return matched rows
+Left join — return matched rows and not matched rows
 
 

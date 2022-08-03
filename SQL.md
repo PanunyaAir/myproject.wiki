@@ -26,6 +26,7 @@ Partition is used to divide the data into a smaller subset. When the data is par
 
 ### Join
 Inner join — Return matched rows
+
 Left join — return matched rows and not matched rows
 
 

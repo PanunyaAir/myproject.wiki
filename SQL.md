@@ -50,6 +50,9 @@ Alter is used to add, delete, or modify columns in an existing table
 A group of SQL statements that is used to perform a specific task.
 It provides advantages. Enhance security, Users can be granted permission to execute a stored procedure rather than high privileges such as UPDATE, SELETE. Allows faster execution.
 
+### Trigger 
+A trigger is a special type of stored procedure that automatically runs when an event occurs in the database server.
+
 
 
 

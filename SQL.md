@@ -46,6 +46,10 @@ It executes inner query first then outer
 ### Alter 
 Alter is used to add, delete, or modify columns in an existing table
 
+### Stored procedure
+A group of SQL statements that is used to perform a specific task.
+It provides advantages. Enhance security, allows faster execution.
+
 
 
 

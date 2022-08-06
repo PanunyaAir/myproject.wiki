@@ -57,6 +57,18 @@ Triggers are useful for auditing data changes or auditing database as well as ma
 ### Cursors
 It can be used when the data needs to be updated row by row. 
 
+### T-SQL,PL/SQL,SQL
+T-SQL (Transact-SQL) is the extension of SQL. It is a procedural language used by Microsoft in SQL Server.
+PL/SQL is a procedural language used by Oracle
+SQL is a query language. Less standardized, and used by almost all relational database management systems: SQL Server, Oracle, MySQL etc
+Procedural languages are designed to extend SQL's abilities while being able to integrate well with SQL. 
+
+### What is the difference between a primary key and a unique key?
+
+
+###View 
+A view is a virtual table
+
 
 
 

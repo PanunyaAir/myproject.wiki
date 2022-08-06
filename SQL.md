@@ -52,6 +52,7 @@ It provides advantages. Enhance security, Users can be granted permission to exe
 
 ### Trigger 
 A trigger is a special type of stored procedure that automatically runs when an event occurs in the database server.
+Triggers are useful for auditing data changes or auditing database as well as managing business rules. 
 
 
 

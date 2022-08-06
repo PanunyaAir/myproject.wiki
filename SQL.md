@@ -67,10 +67,10 @@ Procedural languages are designed to extend SQL's abilities while being able to 
 
 
 ###View 
-A view is a virtual table that consists of a subset of data from a table. 
+A view is a virtual table that consists of a subset of data from a table. To prevent direct access to database tables (for security purposes). Allow you to reuse common ways of looking at the data without having to write the same complex SQL over and over
 
 ### Subquery
-Subquery is a query within another query. A subquery is always executed first, and its result is then passed on to the main query. To prevent direct access to database tables (for security purposes). 
+Subquery is a query within another query. A subquery is always executed first, and its result is then passed on to the main query. 
 
 
 

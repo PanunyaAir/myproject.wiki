@@ -64,7 +64,7 @@ SQL is a query language. Less standardized, and used by almost all relational da
 Procedural languages are designed to extend SQL's abilities while being able to integrate well with SQL. 
 
 ### What is the difference between a primary key and a unique key?
-
+Primary key - PK is used to identify table records uniquely. It cannot have NULL values and must contain unique values.
 
 ### View 
 A view is a virtual table that consists of a subset of data from a table. To prevent direct access to database tables (for security purposes). Allow you to reuse common ways of looking at the data without having to write the same complex SQL over and over
@@ -72,6 +72,12 @@ A view is a virtual table that consists of a subset of data from a table. To pre
 ### Subquery
 Subquery is a query within another query. A subquery is always executed first, and its result is then passed on to the main query. 
 
+### Constraints
+Constraints are used to specify rules for processing data and limiting the type of data that can go into a table.
 
+### Index
+Indexes help speed up searching in a database. 
 
+### Function
+A function can only return a single value or table; the ability to insert, update, and delete records in database tables is not available.
 

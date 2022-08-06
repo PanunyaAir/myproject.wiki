@@ -66,7 +66,7 @@ Procedural languages are designed to extend SQL's abilities while being able to 
 ### What is the difference between a primary key and a unique key?
 
 
-###View 
+### View 
 A view is a virtual table that consists of a subset of data from a table. To prevent direct access to database tables (for security purposes). Allow you to reuse common ways of looking at the data without having to write the same complex SQL over and over
 
 ### Subquery

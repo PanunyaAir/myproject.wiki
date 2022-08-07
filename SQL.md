@@ -1,3 +1,9 @@
+### Database 
+Database is an organized collection of related data where the data is stored and organized
+
+### DBMS (database management system) & RDBMS (relational database management system)
+The key difference is that RDBMS stores data in a table form, and it has relationships between tables. While DBMS stores data as file, so there will be no relationship.
+
 ### SQL and MySQL
 SQL is coding language, MY SQL is a tool
 
@@ -26,7 +32,10 @@ Partition is used to divide the data into a smaller subset. When the data is par
 
 ### Join
 * Inner join — Return matched rows
-* Left join — return matched rows and not matched rows
+* Left join — Return all records from the left table, even when they do not match in the right table. Missing values become NULL
+* Right join — Return all records from the right table, even when they do not match in the left table. Missing values become NULL
+* Self join - Self join is used to join a table to itself. 
+
 
 ### Union and Join
 Union is used to combine rows from two tables, whereas Join combines columns from two or more tables
@@ -65,9 +74,13 @@ Procedural languages are designed to extend SQL's abilities while being able to 
 
 ### What is the difference between a primary key and a unique key?
 Primary key - PK is used to identify table records uniquely. It cannot have NULL values and must contain unique values.
+Unique key - UK is used to ensure that data is not duplicated in two rows in the database. 
 
 ### View 
-A view is a virtual table that consists of a subset of data from a table. To prevent direct access to database tables (for security purposes). Allow you to reuse common ways of looking at the data without having to write the same complex SQL over and over
+A view is a virtual table that consists of a subset of data from a table. To prevent direct access to database tables (for security purposes). Allow you to reuse common ways of looking at the data without having to write the same complex SQL over and over. 
+
+### View & Stored procedure
+View is used when only a SELECT statement is needed. You can create a view with only the columns you need and grant access to the view. Stored procedures hold the more complex logic, such as INSERT, DELETE, and UPDATE statements to automate large SQL workflows.
 
 ### Subquery
 Subquery is a query within another query. A subquery is always executed first, and its result is then passed on to the main query. 
@@ -79,5 +92,8 @@ Constraints are used to specify rules for processing data and limiting the type 
 Indexes help speed up searching in a database. 
 
 ### Function
-A function can only return a single value or table; the ability to insert, update, and delete records in database tables is not available.
+A set of SQL statements that allows input parameters, perform processing, and return results. A function can only return a single value or table; the ability to insert, update, and delete records in database tables is not available.
+
+### UNION & UNION ALL
+UNION will exclude duplicate records, whereas UNION ALL will include duplicate records.
 

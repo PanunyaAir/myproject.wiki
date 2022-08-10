@@ -1,4 +1,4 @@
-##### 196- Delete duplicate emails
+#### 196- Delete duplicate emails
 ```
 DELETE p1 
 FROM Person p1,Person p2

@@ -4,6 +4,7 @@ select email
 from person
 group by email
 having count(email) >1
+```
 
 #### 196- Delete duplicate emails
 ```
@@ -18,3 +19,4 @@ from Employee a,
      Employee b
 where a.managerid = b.id 
 and a.salary > b.salary
+```
